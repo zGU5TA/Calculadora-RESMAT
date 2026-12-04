@@ -163,4 +163,4 @@ A aba **Deformada** desenha a estrutura (antes tracejada, depois cheia) com fato
 e o último gráfico da aba **Diagramas** mostra a reta deformada. Eles mostram a posição original (tracejada), a reta deformada e as cotas δA, δB e δC
 (+ sobe, − desce). O painel de resultados também informa a rotação da viga e quanto a flexão
 ignorada valeria (a flecha da viga flexível menos a da rígida), que mostra o tamanho do erro
-da hipótese.
+em hipótese.
